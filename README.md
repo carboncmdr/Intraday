@@ -14,14 +14,14 @@
 
 <p align="center">🌐 <a href="README_cn.md">简体中文</a></p>
 
-**Intraday** is the intraday research repository of **Mark**, the quant-strategy agent, and a sub-project of [quant-agent](https://github.com/xhqing/quant-agent) (Mark): intraday-scale strategy research — order-flow (mbo) features, minute-level ML signals, walk-forward validation, and execution-modeling simulations. The system consists of one main repository plus three sub-project repositories, each with its own role:
+**Intraday** is the intraday research repository of **Mark**, the quant-strategy agent, and a sub-project of [quant-agent](https://github.com/carboncmdr/quant-agent) (Mark): intraday-scale strategy research — order-flow (mbo) features, minute-level ML signals, walk-forward validation, and execution-modeling simulations. The system consists of one main repository plus three sub-project repositories, each with its own role:
 
 | Repository | Role | Visibility |
 |---|---|---|
-| [quant-agent](https://github.com/xhqing/quant-agent) | Main repository — Mark's agent project and public face | Public |
+| [quant-agent](https://github.com/carboncmdr/quant-agent) | Main repository — Mark's agent project and public face | Public |
 | **Intraday (this repo)** | Sub-project — where intraday research happens | Public |
-| [Swing](https://github.com/xhqing/Swing) | Sub-project — the delivered day-K trend-following toolset | Public |
-| [gridtrader](https://github.com/xhqing/gridtrader) | Sub-project — grid-trading strategy development & backtesting tool | Public |
+| [Swing](https://github.com/carboncmdr/Swing) | Sub-project — the delivered day-K trend-following toolset | Public |
+| [gridtrader](https://github.com/carboncmdr/gridtrader) | Sub-project — grid-trading strategy development & backtesting tool | Public |
 
 > This is a research repository, not a product: `intraday/` holds experiment and validation scripts, with conclusions continuously revised and recorded. **Not for live trading, not financial advice.** Mark does not watch the market or place orders — this is an independent research project, and conclusions stand on their own walk-forward backtests.
 
@@ -65,7 +65,7 @@ Intraday/
 | **Longbridge CLI** | 10+ yr day K (paginated, 1000/page) | Day-K cross-validation |
 | Futu capital flow / order-book snapshot / turnover | Current day only, no history | Excluded from backtests |
 
-Full survey (incl. paid channels) lives in the quant skill of the main repo: [`data-sources.md`](https://github.com/xhqing/quant-agent/blob/main/.agents/skills/quant/data-sources.md).
+Full survey (incl. paid channels) lives in the quant skill of the main repo: [`data-sources.md`](https://github.com/carboncmdr/quant-agent/blob/main/.agents/skills/quant/data-sources.md).
 
 ## Prerequisites
 
@@ -83,9 +83,9 @@ Quantitative strategies are research tools, not guarantees. Backtested performan
 
 This project is released under the MIT License, and you are additionally asked to **credit the author and cite the source** whenever you use, redistribute, or build upon it:
 
-- **Author:** xhqing
+- **Author:** carboncmdr
 - **Project:** Intraday — Mark's intraday research repository (quant-agent sub-project)
-- **Main repository:** https://github.com/xhqing/quant-agent
+- **Main repository:** https://github.com/carboncmdr/quant-agent
 
 If you reference code or derive from this repository, please retain this attribution in your documentation, README, or acknowledgements.
 
@@ -93,4 +93,4 @@ If you reference code or derive from this repository, please retain this attribu
 
 ## License
 
-[MIT](LICENSE.md) © 2026 xhqing.
+[MIT](LICENSE.md) © 2026 carboncmdr.

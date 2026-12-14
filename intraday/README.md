@@ -1,6 +1,6 @@
 # intraday — 日内策略探索（研究中的方向）
 
-> 本仓库（Intraday）的研究本体目录。已交付的日 K 策略已拆分至独立公开仓库 [Swing](https://github.com/xhqing/Swing)；本目录专注日内，当前处于研究阶段，结论尚未定型，**不用于实盘**。策略原理的完整梳理见 [`STRATEGY.md`](STRATEGY.md)。
+> 本仓库（Intraday）的研究本体目录。已交付的日 K 策略已拆分至独立公开仓库 [Swing](https://github.com/carboncmdr/Swing)；本目录专注日内，当前处于研究阶段，结论尚未定型，**不用于实盘**。策略原理的完整梳理见 [`STRATEGY.md`](STRATEGY.md)。
 
 ## 目录内容
 

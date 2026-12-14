@@ -1,6 +1,6 @@
 # Intraday（日内尺度策略研究）
 
-**Intraday** 是量化策略 agent **Mark**（[quant-agent](https://github.com/xhqing/quant-agent)）名下的子项目。2026-11-08 曾并入 quant-agent 成为目录，2026-11-23 抽回为独立仓库——两段历史都在本仓库提交记录里。
+**Intraday** 是量化策略 agent **Mark**（[quant-agent](https://github.com/carboncmdr/quant-agent)）名下的子项目。2026-11-08 曾并入 quant-agent 成为目录，2026-11-23 抽回为独立仓库——两段历史都在本仓库提交记录里。
 
 日内尺度策略研究：订单流 mbo 特征、分钟级 ML 信号、walk-forward 验证、执行口径模拟。代码在 `intraday/` 子目录下。
 
